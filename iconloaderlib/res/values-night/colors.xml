@@ -1,7 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <color name="themed_icon_color">@android:color/system_accent1_200</color>
-    <color name="themed_icon_background_color">@android:color/system_neutral2_800</color>
-    <color name="themed_badge_icon_color">#003355</color>
-    <color name="themed_badge_icon_background_color">@android:color/system_neutral2_200</color>
+    <color name="themed_icon_background_color">@android:color/system_surface_container_highest_dark</color>
 </resources>
